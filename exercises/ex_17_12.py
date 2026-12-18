@@ -1,11 +1,13 @@
+import math
+
 ticker = 'AAPL'
-price = float(327.68)
-quantity = int(10)
-is_active = bool(True)
-print(type(ticker))
-print(type(price))
-print(type(quantity))
-print(type(is_active))
+price = 327.68
+quantity = 10
+is_active = True
+print(ticker, type(ticker))
+print(price, type(price))
+print(quantity, type(quantity))
+print(is_active, type(is_active))
 
 total = price * quantity
 print(total)
@@ -17,6 +19,7 @@ print('Бумага ', ticker, ': ', quantity, ' шт. по ', price, ' $, ит�
 print('Сколько купить?')
 n = int(input())
 print('Покупаем', n, 'шт.')
+print(type(n))
 
 change = float(-1.5)
 if change > 0 :
@@ -26,9 +29,9 @@ elif change < 0 :
 else:
     print('без изменений')
 
-is_logged = bool(True)
-has_subscription = bool(False)
-if is_logged==True and has_subscription==True :
+is_logged = True
+has_subscription = False
+if is_logged and has_subscription :
     print('Доступ к платному посту')
 else:
     print('Нужна подписка')
@@ -42,7 +45,7 @@ for i in range(0, 21, 5):
 
 name = 'Tyrian Trade'
 print(len(name))
-length = max(len('AAPL'), len('GOOGL'), len('MA'))
+length = max('AAPL', 'GOOGL', 'MA', key=len)
 print(length)
 
 email = "anon@tyrian.com"
@@ -50,3 +53,14 @@ if "@" in email :
     print('Email похож на настоящий')
 else:
     print('Нет @')
+
+ticker = 'AAPL'
+price = 327.68
+quantity = 10
+print(f"Бумага {ticker}: {quantity} шт. по {price} $, итого {price * quantity} $")
+
+for i in range(1,6):
+    print(f"Запрос №{i} отправлен")
+
+print(math.sqrt(16))
+print(math.ceil(2.1))
